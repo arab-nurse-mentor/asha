@@ -309,7 +309,7 @@ export const legalContent: Record<LegalPageKey, Record<Lang, LegalDoc>> = {
         {
           heading: "Payment",
           paragraphs: [
-            "Payment is made in advance through a secure Ziina payment link. Your session or package starts after payment is received. Prices are shown on the consultation page and may change in the future. The price you paid will not change.",
+            "Payment is made in advance through a secure Ziina payment link. Your package period (30 or 60 days) starts from the date of your first session, not the date of payment. Prices are shown on the consultation page and may change in the future. The price you paid will not change.",
           ],
         },
         {
@@ -359,7 +359,7 @@ export const legalContent: Record<LegalPageKey, Record<Lang, LegalDoc>> = {
         {
           heading: "Lacag-bixinta",
           paragraphs: [
-            "Lacagta waxaa la bixiyaa hore iyadoo loo marayo link lacag-bixin oo ammaan ah oo Ziina ah. Kulankaaga ama xirmadaadu waxay bilaabanaysaa marka lacagta la helo. Qiimayaasha waxaa lagu muujiyay bogga la-tashiga waxayna isbeddeli karaan mustaqbalka. Qiimihii aad bixisay isma beddelayo.",
+            "Lacagta waxaa la bixiyaa hore iyadoo loo marayo link lacag-bixin oo ammaan ah oo Ziina ah. Muddada xirmadaadu (30 ama 60 maalmood) waxay ka bilaabanaysaa taariikhda kulankaaga ugu horreeya, ee kama bilaabanayso taariikhda lacag-bixinta. Qiimayaasha waxaa lagu muujiyay bogga la-tashiga waxayna isbeddeli karaan mustaqbalka. Qiimihii aad bixisay isma beddelayo.",
           ],
         },
         {
@@ -409,7 +409,7 @@ export const legalContent: Record<LegalPageKey, Record<Lang, LegalDoc>> = {
         {
           heading: "الدفع",
           paragraphs: [
-            "الدفع يكون مقدماً عن طريق رابط دفع آمن من Ziina. تبدأ جلستك أو باقتك بعد استلام الدفع. الأسعار موضحة في صفحة الاستشارة وقد تتغير مستقبلاً، أما السعر الذي دفعته فلن يتغير.",
+            "الدفع يكون مقدماً عن طريق رابط دفع آمن من Ziina. تبدأ مدة الباقة (٣٠ أو ٦٠ يومًا) من تاريخ أول جلسة، وليس من تاريخ الدفع. الأسعار موضحة في صفحة الاستشارة وقد تتغير مستقبلاً، أما السعر الذي دفعته فلن يتغير.",
           ],
         },
         {
