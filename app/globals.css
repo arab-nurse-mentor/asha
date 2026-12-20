@@ -2,7 +2,7 @@
 @plugin "@tailwindcss/typography";
 
 :root {
-  --background: #ffffff;
+  --background: #faf6ee;
   --foreground: #171717;
 }
 
@@ -13,12 +13,8 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+/* Light design only: the site is not built for dark mode */
+:root { color-scheme: light; }
 
 body {
   background: var(--background);
