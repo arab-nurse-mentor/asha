@@ -122,7 +122,7 @@ export const translations = {
     aboutStoryText: "I created Arab Nurse Mentor after my own move from the Gulf to Ireland.|I know how confusing registration and a new health system can feel, so I share clear, honest guidance to help you move forward, step by step.",
     aboutOfferTitle: "What I offer",
     aboutOfferTitles: "Guidance articles|Personal consultations|CV and interview preparation|Safe, honest advice",
-    aboutOfferDescs: "Free articles on English tests, the adaptation or aptitude test, and nurse pay.|One-to-one online sessions to plan your next steps.|CV editing and a mock interview (Premium package).|Trusted agencies paid by the employer, so you avoid scams.",
+    aboutOfferDescs: "Free articles on English tests, the adaptation or aptitude test, and nurse pay.|One-to-one online sessions to plan your next steps.|CV editing and a mock interview (Premium package).|Guidance on trusted agencies paid by the employer, so you avoid scams.",
     aboutCtaTitle: "Ready to Start Your Journey?",
     aboutCtaText: "Read the guidance or book a consultation to take your next step.",
     aboutCtaGuidance: "Explore Guidance",
@@ -187,7 +187,7 @@ export const translations = {
     consultHowTitle: "How It Works",
     consultHowItems: "Choose your package and pay|Send me your payment confirmation|We book your 30-minute online session",
     consultRulesTitle: "Good to Know",
-    consultRulesItems: "Not an official body – I am not part of NMBI or the HSE, and the final registration decision is NMBI's|No job guarantee – the hiring decision is the employer's|I point you to trusted recruitment agencies that are paid by the employer, not by you, to help you avoid scams|Guidance and education only – not medical or legal advice",
+    consultRulesItems: "Not an official body – I am not part of NMBI or the HSE, and the final registration decision is NMBI's|No job guarantee – the hiring decision is the employer's|Guidance on trusted recruitment agencies that are paid by the employer, not by you, to help you avoid scams|Guidance and education only – not medical or legal advice",
 
     // Career Paths Page
     careerPathsPageTitle: "Nursing Career Paths",
@@ -364,7 +364,7 @@ export const translations = {
     aboutStoryText: "Waxaan aasaasay Arab Nurse Mentor kadib markii aan aniga laftaydu ka soo guuray Khaliijka una guuray Ireland.|Waan ogahay sida ay u jahwareerin karaan diiwaangelinta iyo nidaam caafimaad oo cusub, sidaa darteed waxaan wadaagaa hagitaan cad oo daacad ah si aad hore ugu socoto, tallaabo tallaabo.",
     aboutOfferTitle: "Waxa aan bixiyo",
     aboutOfferTitles: "Maqaallo hagitaan|La-tashi shakhsi ah|Diyaarinta CV-ga iyo waraysiga|Talo daacad ah oo ammaan ah",
-    aboutOfferDescs: "Maqaallo bilaash ah oo ku saabsan imtixaannada Ingiriisiga, la-qabsiga ama imtixaanka aptitude, iyo mushaharka.|Kulamo hal-ka-hal ah oo khadka ah si aan u qorsheyno tallaabooyinkaaga.|Hagaajinta CV-ga iyo waraysi tijaabo ah (xirmada Premium).|Shirkado la isku halleyn karo oo loo-shaqeeyuhu lacagta siiyo, si aad uga badbaaddo khiyaanada.",
+    aboutOfferDescs: "Maqaallo bilaash ah oo ku saabsan imtixaannada Ingiriisiga, la-qabsiga ama imtixaanka aptitude, iyo mushaharka.|Kulamo hal-ka-hal ah oo khadka ah si aan u qorsheyno tallaabooyinkaaga.|Hagaajinta CV-ga iyo waraysi tijaabo ah (xirmada Premium).|Hago ku saabsan shirkado la isku halleyn karo oo loo-shaqeeyuhu lacagta siiyo, si aad uga badbaaddo khiyaanada.",
     aboutCtaTitle: "Diyaar ma u tahay inaad bilowdo safarkaaga?",
     aboutCtaText: "Akhri maqaallada ama ballanso la-tashi si aad u qaaddo tallaabadaada xigta.",
     aboutCtaGuidance: "Eeg Maqaallada",
@@ -429,7 +429,7 @@ export const translations = {
     consultHowTitle: "Sida Ay U Shaqeyso",
     consultHowItems: "Dooro xirmadaada oo bixi lacagta|Ii soo dir caddaynta lacag-bixinta|Waxaan qabaneynaa kulankaaga online ah ee 30 daqiiqo",
     consultRulesTitle: "Waa In Aad Ogaataa",
-    consultRulesItems: "Ma ihi hay'ad rasmi ah – ka mid ma ihi NMBI ama HSE, go'aanka ugu dambeeya ee diiwaangelinta waa kan NMBI|Shaqo lama dammaanad qaado – go'aanka shaqaalaysiinta waa kan loo shaqeeyaha|Waxaan kugu hagayaa wakaalado shaqaalaysiin oo la isku halleyn karo oo uu bixiyo loo shaqeeyaha, adiga ma aha, si aad uga badbaaddo khiyaanada|Hago iyo waxbarasho oo kaliya – ma aha talo caafimaad ama sharci",
+    consultRulesItems: "Ma ihi hay'ad rasmi ah – ka mid ma ihi NMBI ama HSE, go'aanka ugu dambeeya ee diiwaangelinta waa kan NMBI|Shaqo lama dammaanad qaado – go'aanka shaqaalaysiinta waa kan loo shaqeeyaha|Hago ku saabsan wakaalado shaqaalaysiin oo la isku halleyn karo oo uu bixiyo loo shaqeeyaha, adiga ma aha, si aad uga badbaaddo khiyaanada|Hago iyo waxbarasho oo kaliya – ma aha talo caafimaad ama sharci",
 
     // Career Paths Page
     careerPathsPageTitle: "Waddooyinka Shaqada ee Kalkaalinta",
@@ -606,7 +606,7 @@ export const translations = {
     aboutStoryText: "أنشأت «مرشدة الممرضين العرب» بعد تجربتي في الانتقال من الخليج إلى إيرلندا.|أعرف كم قد يكون التسجيل والتأقلم مع نظام صحي جديد أمرًا محيّرًا، لذلك أقدّم إرشادًا واضحًا وصادقًا يساعدك على التقدّم خطوة بخطوة.",
     aboutOfferTitle: "ماذا أقدّم",
     aboutOfferTitles: "مقالات إرشادية|استشارات شخصية|إعداد السيرة الذاتية والمقابلة|نصيحة صادقة وآمنة",
-    aboutOfferDescs: "مقالات مجانية عن امتحانات اللغة الإنجليزية، وفترة التأقلم أو امتحان الكفاءة، ورواتب الممرضين.|جلسات فردية أونلاين لنخطط معًا لخطواتك القادمة.|تعديل السيرة الذاتية ومقابلة تجريبية (ضمن الباقة المميزة).|وكالات موثوقة يدفع لها صاحب العمل، لتتجنب الاحتيال.",
+    aboutOfferDescs: "مقالات مجانية عن امتحانات اللغة الإنجليزية، وفترة التأقلم أو امتحان الكفاءة، ورواتب الممرضين.|جلسات فردية أونلاين لنخطط معًا لخطواتك القادمة.|تعديل السيرة الذاتية ومقابلة تجريبية (ضمن الباقة المميزة).|إرشاد إلى وكالات موثوقة يدفع لها صاحب العمل، لتتجنب الاحتيال.",
     aboutCtaTitle: "هل أنت مستعد لبدء رحلتك؟",
     aboutCtaText: "اقرأ المقالات أو احجز استشارة، وخذ خطوتك القادمة بثقة.",
     aboutCtaGuidance: "تصفّح المقالات",
@@ -671,7 +671,7 @@ export const translations = {
     consultHowTitle: "كيف تحجز؟",
     consultHowItems: "اختر باقتك وادفع|أرسل إثبات الدفع|نحدّد موعد جلستك الأونلاين ومدتها ٣٠ دقيقة",
     consultRulesTitle: "معلومات مهمة",
-    consultRulesItems: "لسنا جهة رسمية، ولا نتبع هيئة NMBI أو HSE، والقرار النهائي بشأن التسجيل يعود إلى NMBI|لا يوجد ضمان للحصول على وظيفة، فقرار التوظيف يعود إلى جهة العمل|نرشدك إلى وكالات توظيف موثوقة يدفع لها صاحب العمل لا أنت، لتتجنب الاحتيال|إرشاد وتعليم فقط، وليس نصيحة طبية أو قانونية",
+    consultRulesItems: "لسنا جهة رسمية، ولا نتبع هيئة NMBI أو HSE، والقرار النهائي بشأن التسجيل يعود إلى NMBI|لا يوجد ضمان للحصول على وظيفة، فقرار التوظيف يعود إلى جهة العمل|إرشاد إلى وكالات توظيف موثوقة يدفع لها صاحب العمل لا أنت، لتتجنب الاحتيال|إرشاد وتعليم فقط، وليس نصيحة طبية أو قانونية",
 
     // Career Paths Page
     careerPathsPageTitle: "مسارات الوظائف في التمريض",
