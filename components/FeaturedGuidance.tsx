@@ -14,13 +14,13 @@ const featuredGuidance = [
     titleKey: "internationalArticleTitle" as const,
     descKey: "internationalArticleDesc" as const,
     href: "/guidance/adaptation-or-aptitude-test",
-    image: "/images/articles/step3.jpg",
+    image: "/images/articles/step2-adaptation.jpg",
   },
   {
     titleKey: "wellbeingArticleTitle" as const,
     descKey: "wellbeingArticleDesc" as const,
     href: "/guidance/nurse-pay-ireland-hse",
-    image: "/images/articles/step5.jpg",
+    image: "/images/articles/step3-pay.jpg",
   },
 ];
 
