@@ -10,6 +10,8 @@ const PAYMENT_LINKS = {
   basic: "https://pay.ziina.com/arabnursementor/to33a43IG",
   standard: "https://pay.ziina.com/arabnursementor/mXhKKfTDJ",
   premium: "https://pay.ziina.com/arabnursementor/SouHNYLT_",
+  // Full Year Mentorship: paste the Ziina link here when it is ready.
+  fullYear: "",
 };
 
 // End-of-year offer ends at midnight on 31 December 2026 (UAE time).
@@ -118,6 +120,45 @@ export default function ConsultationPackages() {
               )}
             </div>
           ))}
+        </div>
+
+        {/* Full Year Mentorship */}
+        <div className="mt-16 rounded-2xl border-2 border-teal-600 bg-white p-6 md:p-10 shadow-lg">
+          <div className="md:flex md:items-start md:justify-between gap-8">
+            <div className="md:max-w-2xl">
+              <h2 className="text-2xl md:text-3xl font-semibold text-teal-900">{t("fyName")}</h2>
+              <p className="mt-1 text-slate-500 italic">{t("fySubtitle")}</p>
+            </div>
+            <p className="mt-4 md:mt-0 flex items-baseline gap-2 shrink-0">
+              <span className="text-4xl font-bold text-teal-700" dir="ltr">{t("fyPrice")}</span>
+              <span className="text-base text-slate-500">{t("fyPriceAed")}</span>
+            </p>
+          </div>
+          <h3 className="mt-6 text-lg font-semibold text-teal-900">{t("fyWhyTitle")}</h3>
+          <p className="mt-2 text-slate-700 leading-relaxed">{t("fyWhyText")}</p>
+          <ul className="mt-6 grid md:grid-cols-2 gap-x-8 gap-y-3 text-slate-700">
+            {splitItems(t("fyItems")).map((item) => (
+              <li key={item} className="flex gap-2">
+                <span className="text-teal-600 font-bold">✓</span>
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-6 text-sm text-slate-600 italic">{t("fyNote")}</p>
+          {PAYMENT_LINKS.fullYear ? (
+            <a
+              href={PAYMENT_LINKS.fullYear}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-6 inline-block bg-teal-600 text-white px-8 py-3 rounded-lg font-medium hover:bg-teal-700 transition"
+            >
+              {t("consultBookBtn")}
+            </a>
+          ) : (
+            <span className="mt-6 inline-block bg-slate-100 text-slate-500 px-8 py-3 rounded-lg font-medium">
+              {t("consultBookingSoon")}
+            </span>
+          )}
         </div>
 
         {/* Package comparison table */}
