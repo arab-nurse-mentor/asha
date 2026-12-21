@@ -173,10 +173,7 @@ export default function ConsultationPackages() {
           )}
         </div>
 
-        {/* WhatsApp note */}
-        <p className="mt-10 text-center text-base text-slate-700">{t("consultWhatsAppNote")}</p>
 
-        <p className="mt-8 text-center text-sm text-slate-600">{t("consultAedNote")}</p>
       </section>
 
       {/* How it works + Good to know */}
