@@ -10,8 +10,11 @@ const PAYMENT_LINKS = {
   basic: "https://pay.ziina.com/arabnursementor/to33a43IG",
   standard: "https://pay.ziina.com/arabnursementor/mXhKKfTDJ",
   premium: "https://pay.ziina.com/arabnursementor/SouHNYLT_",
-  // Full Year Mentorship: paste the Ziina link here when it is ready.
-  fullYear: "",
+  // Full Year Mentorship: offer link (2,100 AED) until 31 December 2026.
+  fullYear: "https://pay.ziina.com/arabnursementor/X3qpVkTCL",
+  // Full Year Mentorship: regular link (2,330 AED) from 1 January 2027.
+  // Paste it here when it is ready. Until then, after the offer the button shows "Booking opens soon".
+  fullYearRegular: "",
 };
 
 // End-of-year offer ends at midnight on 31 December 2026 (UAE time).
@@ -25,6 +28,7 @@ export default function ConsultationPackages() {
   const { t, lang } = useTranslations();
   const isRtl = lang === "ar";
   const offerActive = new Date() < OFFER_ENDS;
+  const fullYearLink = offerActive ? PAYMENT_LINKS.fullYear : PAYMENT_LINKS.fullYearRegular;
 
   const packages = [
     { id: "basic", name: t("pkgBasicName"), tag: t("pkgBasicTag"), price: offerActive ? t("pkgBasicPrice") : t("pkgBasicRegular"), priceAed: offerActive ? t("pkgBasicPriceAed") : t("pkgBasicRegularAed"), regular: t("pkgBasicRegular"), regularAed: t("pkgBasicRegularAed"), items: t("pkgBasicItems"), link: PAYMENT_LINKS.basic, featured: false },
@@ -157,9 +161,9 @@ export default function ConsultationPackages() {
             ))}
           </ul>
           <p className="mt-6 text-sm text-slate-600 italic">{t("fyNote")}</p>
-          {PAYMENT_LINKS.fullYear ? (
+          {fullYearLink ? (
             <a
-              href={PAYMENT_LINKS.fullYear}
+              href={fullYearLink}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-6 inline-block bg-teal-600 text-white px-8 py-3 rounded-lg font-medium hover:bg-teal-700 transition"
