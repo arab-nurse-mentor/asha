@@ -59,9 +59,14 @@ export default function ConsultationPackages() {
           </div>
           <div className="flex items-center gap-4 shrink-0">
             <p className="flex items-baseline gap-2">
-              <span className="text-2xl font-bold text-teal-700" dir="ltr">{t("quickCallPrice")}</span>
-              <span className="text-sm text-slate-500">{t("quickCallPriceAed")}</span>
+              <span className="text-2xl font-bold text-teal-700" dir="ltr">{offerActive ? t("quickCallPrice") : t("quickCallRegular")}</span>
+              <span className="text-sm text-slate-500">{offerActive ? t("quickCallPriceAed") : t("quickCallRegularAed")}</span>
             </p>
+            {offerActive && (
+              <p className="text-xs text-slate-500">
+                {t("consultFromJan")}: <span dir="ltr">{t("quickCallRegular")}</span> ({t("quickCallRegularAed")})
+              </p>
+            )}
             <a
               href={QUICK_CALL_LINK}
               target="_blank"
