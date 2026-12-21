@@ -96,7 +96,8 @@ export default function Header() {
             href="/"
             className="flex items-center gap-2 text-white font-bold text-base sm:text-lg md:text-xl whitespace-nowrap hover:opacity-90 transition"
           >
-            <Icons.Globe />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/images/logo-icon.png" alt="" width={40} height={40} className="w-10 h-10 rounded-full bg-white p-0.5 shrink-0" />
             <span>{t('brandName')}</span>
           </Link>
 
