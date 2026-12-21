@@ -129,10 +129,17 @@ export default function ConsultationPackages() {
               <h2 className="text-2xl md:text-3xl font-semibold text-teal-900">{t("fyName")}</h2>
               <p className="mt-1 text-slate-500 italic">{t("fySubtitle")}</p>
             </div>
-            <p className="mt-4 md:mt-0 flex items-baseline gap-2 shrink-0">
-              <span className="text-4xl font-bold text-teal-700" dir="ltr">{t("fyPrice")}</span>
-              <span className="text-base text-slate-500">{t("fyPriceAed")}</span>
-            </p>
+            <div className="mt-4 md:mt-0 shrink-0">
+              <p className="flex items-baseline gap-2">
+                <span className="text-4xl font-bold text-teal-700" dir="ltr">{offerActive ? t("fyPrice") : t("fyRegular")}</span>
+                <span className="text-base text-slate-500">{offerActive ? t("fyPriceAed") : t("fyRegularAed")}</span>
+              </p>
+              {offerActive && (
+                <p className="mt-1 text-sm text-slate-500">
+                  {t("consultFromJan")}: <span dir="ltr">{t("fyRegular")}</span> ({t("fyRegularAed")})
+                </p>
+              )}
+            </div>
           </div>
           <h3 className="mt-6 text-lg font-semibold text-teal-900">{t("fyWhyTitle")}</h3>
           <p className="mt-2 text-slate-700 leading-relaxed">{t("fyWhyText")}</p>
