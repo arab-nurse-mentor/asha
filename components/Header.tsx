@@ -9,7 +9,6 @@ import { useLanguage, LangCode } from "@/contexts/LanguageContext";
 
 const guidanceCategories = [
   { titleKey: "topicPath" as const, slug: "path-to-ireland", icon: "🇮🇪" },
-  { titleKey: "topicEnglish" as const, slug: "english-tests", icon: "📝" },
   { titleKey: "topicLeadership" as const, slug: "leadership-wellbeing", icon: "🌱" },
 ];
 
