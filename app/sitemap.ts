@@ -38,6 +38,10 @@ export default async function sitemap() {
       lastModified: new Date(),
     },
     {
+      url: `${SITE_URL}/reviews`,
+      lastModified: new Date(),
+    },
+    {
       url: `${SITE_URL}/disclaimer`,
       lastModified: new Date(),
     },
