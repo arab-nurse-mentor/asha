@@ -12,7 +12,6 @@ export default function ReviewsContent() {
       <section className="bg-linear-to-br from-teal-50 to-slate-50 py-14">
         <div className="max-w-3xl mx-auto px-6 text-center">
           <h1 className="text-4xl md:text-5xl font-semibold text-teal-900">{t("reviewsTitle")}</h1>
-          <p className="mt-4 text-lg text-slate-600">{t("reviewsDesc")}</p>
         </div>
       </section>
       <section className="max-w-3xl mx-auto px-6 py-12 space-y-8">
