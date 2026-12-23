@@ -155,6 +155,16 @@ export default function Header() {
             </Link>
 
             <Link
+              href="/reviews"
+              className={`px-3 py-2 rounded-lg transition text-lg font-semibold ${pathname === "/reviews"
+                ? "bg-white/20 text-white"
+                : "text-white hover:bg-white/10"
+                }`}
+            >
+              {t('reviewsNav')}
+            </Link>
+
+            <Link
               href="/contact"
               className={`px-3 py-2 rounded-lg transition text-lg font-semibold ${pathname === "/contact"
                 ? "bg-white/20 text-white"
@@ -340,6 +350,17 @@ export default function Header() {
                   }`}
               >
                 {t('about')}
+              </Link>
+
+              <Link
+                href="/reviews"
+                onClick={() => setMobileOpen(false)}
+                className={`px-4 py-3 rounded-lg transition text-lg font-semibold ${pathname === "/reviews"
+                  ? "bg-white/20 text-white"
+                  : "text-white hover:bg-teal-600"
+                  }`}
+              >
+                {t('reviewsNav')}
               </Link>
 
               <Link
