@@ -34,7 +34,6 @@ export default function ConsultationPackages() {
   const isRtl = lang === "ar";
   const offerActive = new Date() < OFFER_ENDS;
   const fullYearLink = offerActive ? PAYMENT_LINKS.fullYear : PAYMENT_LINKS.fullYearRegular;
-  const quickCallLink = offerActive ? QUICK_CALL_LINK : QUICK_CALL_LINK_REGULAR;
 
   const packages = [
     { id: "basic", name: t("pkgBasicName"), tag: t("pkgBasicTag"), price: offerActive ? t("pkgBasicPrice") : t("pkgBasicRegular"), priceAed: offerActive ? t("pkgBasicPriceAed") : t("pkgBasicRegularAed"), regular: t("pkgBasicRegular"), regularAed: t("pkgBasicRegularAed"), items: t("pkgBasicItems"), link: offerActive ? PAYMENT_LINKS.basic : PAYMENT_LINKS.basicRegular, featured: false },
@@ -78,9 +77,7 @@ export default function ConsultationPackages() {
               </p>
             )}
             <a
-              href={quickCallLink}
-              target="_blank"
-              rel="noopener noreferrer"
+              href="/book?pkg=quickCall"
               className="inline-block border border-teal-600 text-teal-700 px-5 py-2.5 rounded-lg font-medium hover:bg-teal-600 hover:text-white transition"
             >
               {t("quickCallBtn")}
@@ -121,9 +118,7 @@ export default function ConsultationPackages() {
               </ul>
               {pkg.link ? (
                 <a
-                  href={pkg.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href={`/book?pkg=${pkg.id}`}
                   className="mt-8 block text-center bg-teal-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-teal-700 transition"
                 >
                   {t("consultBookBtn")}
@@ -169,9 +164,7 @@ export default function ConsultationPackages() {
           <p className="mt-6 text-sm text-slate-600 italic">{t("fyNote")}</p>
           {fullYearLink ? (
             <a
-              href={fullYearLink}
-              target="_blank"
-              rel="noopener noreferrer"
+              href="/book?pkg=fullYear"
               className="mt-6 inline-block bg-teal-600 text-white px-8 py-3 rounded-lg font-medium hover:bg-teal-700 transition"
             >
               {t("consultBookBtn")}
