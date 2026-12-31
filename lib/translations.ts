@@ -200,7 +200,7 @@ export const translations = {
     fyNote: "The 12 months start from the date of your first session, not the date of payment.",
     consultWhatsAppNote: "WhatsApp support: send your questions any time. I reply within 48 hours.",
     consultHowTitle: "How It Works",
-    consultHowItems: "Choose your package and pay|Send me your payment confirmation|We book your 30-minute online session",
+    consultHowItems: "Choose your package and pay|We book your 30-minute online session",
     consultRulesTitle: "Good to Know",
     consultRulesItems: "Not an official body – I am not part of NMBI or the HSE, and the final registration decision is NMBI's|No job guarantee – the hiring decision is the employer's|Guidance on trusted recruitment agencies that are paid by the employer, not by you, to help you avoid scams|Guidance and education only – not medical or legal advice",
 
@@ -457,7 +457,7 @@ export const translations = {
     fyNote: "12-ka bilood waxay ka bilaabanayaan taariikhda kulankaaga ugu horreeya, ee kama bilaabanayaan taariikhda lacag-bixinta.",
     consultWhatsAppNote: "Taageerada WhatsApp: su'aalahaaga soo dir wakhti kasta. Waxaan kuu jawaabaa 48 saacadood gudahood.",
     consultHowTitle: "Sida Ay U Shaqeyso",
-    consultHowItems: "Dooro xirmadaada oo bixi lacagta|Ii soo dir caddaynta lacag-bixinta|Waxaan qabaneynaa kulankaaga online ah ee 30 daqiiqo",
+    consultHowItems: "Dooro xirmadaada oo bixi lacagta|Waxaan qabaneynaa kulankaaga online ah ee 30 daqiiqo",
     consultRulesTitle: "Waa In Aad Ogaataa",
     consultRulesItems: "Ma ihi hay'ad rasmi ah – ka mid ma ihi NMBI ama HSE, go'aanka ugu dambeeya ee diiwaangelinta waa kan NMBI|Shaqo lama dammaanad qaado – go'aanka shaqaalaysiinta waa kan loo shaqeeyaha|Hago ku saabsan wakaalado shaqaalaysiin oo la isku halleyn karo oo uu bixiyo loo shaqeeyaha, adiga ma aha, si aad uga badbaaddo khiyaanada|Hago iyo waxbarasho oo kaliya – ma aha talo caafimaad ama sharci",
 
@@ -714,7 +714,7 @@ export const translations = {
     fyNote: "تبدأ مدة الاثني عشر شهرًا من تاريخ أول جلسة، وليس من تاريخ الدفع.",
     consultWhatsAppNote: "الدعم عبر واتساب: أرسل أسئلتك في أي وقت، وسأرد عليك خلال ٤٨ ساعة.",
     consultHowTitle: "كيف تحجز؟",
-    consultHowItems: "اختر باقتك وادفع|أرسل إثبات الدفع|نحدّد موعد جلستك الأونلاين ومدتها ٣٠ دقيقة",
+    consultHowItems: "اختر باقتك وادفع|نحدّد موعد جلستك الأونلاين ومدتها ٣٠ دقيقة",
     consultRulesTitle: "معلومات مهمة",
     consultRulesItems: "لسنا جهة رسمية، ولا نتبع هيئة NMBI أو HSE، والقرار النهائي بشأن التسجيل يعود إلى NMBI|لا يوجد ضمان للحصول على وظيفة، فقرار التوظيف يعود إلى جهة العمل|إرشاد إلى وكالات توظيف موثوقة يدفع لها صاحب العمل لا أنت، لتتجنب الاحتيال|إرشاد وتعليم فقط، وليس نصيحة طبية أو قانونية",
 

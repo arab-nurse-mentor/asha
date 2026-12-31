@@ -3,18 +3,23 @@
 import { useTranslations } from "@/lib/translations";
 
 // Payment links for each package (Ziina).
+// Offer links (with the 10% discount) are used until the offer ends,
+// then the regular-price links are used automatically.
 // Leave a link empty ("") and its button shows "Booking opens soon".
 const QUICK_CALL_LINK = "https://pay.ziina.com/arabnursementor/l1ephh7Bq";
+const QUICK_CALL_LINK_REGULAR = "https://pay.ziina.com/arabnursementor/BJSEHWc_hm";
 
 const PAYMENT_LINKS = {
+  // Offer links (until 31 December 2026, UAE time)
   basic: "https://pay.ziina.com/arabnursementor/to33a43IG",
   standard: "https://pay.ziina.com/arabnursementor/mXhKKfTDJ",
   premium: "https://pay.ziina.com/arabnursementor/SouHNYLT_",
-  // Full Year Mentorship: offer link (2,100 AED) until 31 December 2026.
   fullYear: "https://pay.ziina.com/arabnursementor/X3qpVkTCL",
-  // Full Year Mentorship: regular link (2,330 AED) from 1 January 2027.
-  // Paste it here when it is ready. Until then, after the offer the button shows "Booking opens soon".
-  fullYearRegular: "",
+  // Regular-price links (from 1 January 2027)
+  basicRegular: "https://pay.ziina.com/arabnursementor/5yDdNFwae", // 249 AED
+  standardRegular: "https://pay.ziina.com/arabnursementor/-isMYrzy4", // 329 AED
+  premiumRegular: "https://pay.ziina.com/arabnursementor/gZ899lB61", // 415 AED
+  fullYearRegular: "https://pay.ziina.com/arabnursementor/VCd2W2P7Z3", // 2,330 AED
 };
 
 // End-of-year offer ends at midnight on 31 December 2026 (UAE time).
@@ -29,11 +34,12 @@ export default function ConsultationPackages() {
   const isRtl = lang === "ar";
   const offerActive = new Date() < OFFER_ENDS;
   const fullYearLink = offerActive ? PAYMENT_LINKS.fullYear : PAYMENT_LINKS.fullYearRegular;
+  const quickCallLink = offerActive ? QUICK_CALL_LINK : QUICK_CALL_LINK_REGULAR;
 
   const packages = [
-    { id: "basic", name: t("pkgBasicName"), tag: t("pkgBasicTag"), price: offerActive ? t("pkgBasicPrice") : t("pkgBasicRegular"), priceAed: offerActive ? t("pkgBasicPriceAed") : t("pkgBasicRegularAed"), regular: t("pkgBasicRegular"), regularAed: t("pkgBasicRegularAed"), items: t("pkgBasicItems"), link: PAYMENT_LINKS.basic, featured: false },
-    { id: "standard", name: t("pkgStandardName"), tag: t("pkgStandardTag"), price: offerActive ? t("pkgStandardPrice") : t("pkgStandardRegular"), priceAed: offerActive ? t("pkgStandardPriceAed") : t("pkgStandardRegularAed"), regular: t("pkgStandardRegular"), regularAed: t("pkgStandardRegularAed"), items: t("pkgStandardItems"), link: PAYMENT_LINKS.standard, featured: false },
-    { id: "premium", name: t("pkgPremiumName"), tag: t("pkgPremiumTag"), price: offerActive ? t("pkgPremiumPrice") : t("pkgPremiumRegular"), priceAed: offerActive ? t("pkgPremiumPriceAed") : t("pkgPremiumRegularAed"), regular: t("pkgPremiumRegular"), regularAed: t("pkgPremiumRegularAed"), items: t("pkgPremiumItems"), link: PAYMENT_LINKS.premium, featured: true },
+    { id: "basic", name: t("pkgBasicName"), tag: t("pkgBasicTag"), price: offerActive ? t("pkgBasicPrice") : t("pkgBasicRegular"), priceAed: offerActive ? t("pkgBasicPriceAed") : t("pkgBasicRegularAed"), regular: t("pkgBasicRegular"), regularAed: t("pkgBasicRegularAed"), items: t("pkgBasicItems"), link: offerActive ? PAYMENT_LINKS.basic : PAYMENT_LINKS.basicRegular, featured: false },
+    { id: "standard", name: t("pkgStandardName"), tag: t("pkgStandardTag"), price: offerActive ? t("pkgStandardPrice") : t("pkgStandardRegular"), priceAed: offerActive ? t("pkgStandardPriceAed") : t("pkgStandardRegularAed"), regular: t("pkgStandardRegular"), regularAed: t("pkgStandardRegularAed"), items: t("pkgStandardItems"), link: offerActive ? PAYMENT_LINKS.standard : PAYMENT_LINKS.standardRegular, featured: false },
+    { id: "premium", name: t("pkgPremiumName"), tag: t("pkgPremiumTag"), price: offerActive ? t("pkgPremiumPrice") : t("pkgPremiumRegular"), priceAed: offerActive ? t("pkgPremiumPriceAed") : t("pkgPremiumRegularAed"), regular: t("pkgPremiumRegular"), regularAed: t("pkgPremiumRegularAed"), items: t("pkgPremiumItems"), link: offerActive ? PAYMENT_LINKS.premium : PAYMENT_LINKS.premiumRegular, featured: true },
   ];
 
   return (
@@ -72,7 +78,7 @@ export default function ConsultationPackages() {
               </p>
             )}
             <a
-              href={QUICK_CALL_LINK}
+              href={quickCallLink}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-block border border-teal-600 text-teal-700 px-5 py-2.5 rounded-lg font-medium hover:bg-teal-600 hover:text-white transition"
