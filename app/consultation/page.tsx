@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ConsultationPackages from "@/components/ConsultationPackages";
+import { bookingFlowReady } from "@/lib/booking";
 
 export const metadata: Metadata = {
   title: "Consultation | Arab Nurse Mentor",
@@ -7,5 +8,7 @@ export const metadata: Metadata = {
 };
 
 export default function ConsultationPage() {
-  return <ConsultationPackages />;
+  // Use the booking form only when its settings exist in Vercel;
+  // otherwise the buttons go straight to the Ziina payment links.
+  return <ConsultationPackages flowReady={bookingFlowReady()} />;
 }

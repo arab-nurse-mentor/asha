@@ -29,7 +29,7 @@ const OFFER_ENDS = new Date("2027-01-01T00:00:00+04:00");
 
 const splitItems = (value: string) => value.split("|").map((item) => item.trim());
 
-export default function ConsultationPackages() {
+export default function ConsultationPackages({ flowReady = false }: { flowReady?: boolean }) {
   const { t, lang } = useTranslations();
   const isRtl = lang === "ar";
   const offerActive = new Date() < OFFER_ENDS;
@@ -77,7 +77,8 @@ export default function ConsultationPackages() {
               </p>
             )}
             <a
-              href="/book?pkg=quickCall"
+              href={flowReady ? "/book?pkg=quickCall" : (offerActive ? QUICK_CALL_LINK : QUICK_CALL_LINK_REGULAR)}
+              {...(flowReady ? {} : { target: "_blank", rel: "noopener noreferrer" })}
               className="inline-block border border-teal-600 text-teal-700 px-5 py-2.5 rounded-lg font-medium hover:bg-teal-600 hover:text-white transition"
             >
               {t("quickCallBtn")}
@@ -118,7 +119,8 @@ export default function ConsultationPackages() {
               </ul>
               {pkg.link ? (
                 <a
-                  href={`/book?pkg=${pkg.id}`}
+                  href={flowReady ? `/book?pkg=${pkg.id}` : pkg.link}
+                  {...(flowReady ? {} : { target: "_blank", rel: "noopener noreferrer" })}
                   className="mt-8 block text-center bg-teal-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-teal-700 transition"
                 >
                   {t("consultBookBtn")}
@@ -164,7 +166,8 @@ export default function ConsultationPackages() {
           <p className="mt-6 text-sm text-slate-600 italic">{t("fyNote")}</p>
           {fullYearLink ? (
             <a
-              href="/book?pkg=fullYear"
+              href={flowReady ? "/book?pkg=fullYear" : fullYearLink}
+              {...(flowReady ? {} : { target: "_blank", rel: "noopener noreferrer" })}
               className="mt-6 inline-block bg-teal-600 text-white px-8 py-3 rounded-lg font-medium hover:bg-teal-700 transition"
             >
               {t("consultBookBtn")}
