@@ -202,7 +202,7 @@ export const translations = {
     consultHowTitle: "How It Works",
     consultHowItems: "Choose your package and pay|We book your 30-minute online session",
     consultRulesTitle: "Good to Know",
-    consultRulesItems: "Not an official body – I am not part of NMBI or the HSE, and the final registration decision is NMBI's|No job guarantee – the hiring decision is the employer's|Guidance on trusted recruitment agencies that are paid by the employer, not by you, to help you avoid scams|Guidance and education only – not medical or legal advice",
+    consultRulesItems: "Not an official body – I am not part of NMBI or the HSE, and the final registration decision is NMBI's|No job guarantee – the hiring decision is the employer's|Guidance and education only – not medical or legal advice – to help you save time and effort and improve your chances of success on your career journey to Ireland",
 
     // Career Paths Page
     careerPathsPageTitle: "Nursing Career Paths",
@@ -716,7 +716,7 @@ export const translations = {
     consultHowTitle: "كيف تحجز؟",
     consultHowItems: "اختر باقتك وادفع|نحدّد موعد جلستك الأونلاين ومدتها ٣٠ دقيقة",
     consultRulesTitle: "معلومات مهمة",
-    consultRulesItems: "لسنا جهة رسمية، ولا نتبع هيئة NMBI أو HSE، والقرار النهائي بشأن التسجيل يعود إلى NMBI|لا يوجد ضمان للحصول على وظيفة، فقرار التوظيف يعود إلى جهة العمل|إرشاد إلى وكالات توظيف موثوقة يدفع لها صاحب العمل لا أنت، لتتجنب الاحتيال|إرشاد وتعليم فقط، وليس نصيحة طبية أو قانونية",
+    consultRulesItems: "لسنا جهة رسمية، ولا نتبع هيئة NMBI أو HSE، والقرار النهائي بشأن التسجيل يعود إلى NMBI|لا يوجد ضمان للحصول على وظيفة، فقرار التوظيف يعود إلى جهة العمل|إرشاد وتعليم فقط، وليس نصيحة طبية أو قانونية، لمساعدتك على توفير وقتك وجهدك وزيادة فرص نجاحك في رحلتك المهنية نحو إيرلندا",
 
     // Career Paths Page
     careerPathsPageTitle: "مسارات الوظائف في التمريض",
